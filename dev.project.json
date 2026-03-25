@@ -1,0 +1,15 @@
+{
+  "name": "template-package",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "Packages": {
+        "$path": "Packages",
+        "template-package": {
+          "$path": "src"
+        }
+      }
+    }
+  }
+}

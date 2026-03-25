@@ -1,0 +1,6 @@
+{
+  "name": "template-package",
+  "tree": {
+    "$path": "src"
+  }
+}
